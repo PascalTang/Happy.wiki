@@ -48,11 +48,11 @@ Structural Patterns  【結構模式】：
 
 使用時機：when two incompatible classes should work together。
 
-  --Default Adapter
++ Default Adapter
 
-  --Object Adapter
++ Object Adapter
 
-  --Class Adapter
++ Class Adapter
 
 > Bridge  (橋樑模式)：將一個抽象與實現解耦，以便兩者可以獨立的變化。
 
