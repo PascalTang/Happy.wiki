@@ -1,20 +1,10 @@
-
-> Builder
-+ 相同的方法，不同的执行顺序，产生不同的事件结果时
-+ 多个部件或零件，都可以装配到一个对象中，但是产生的运行结果又不相同时
-+ 产品类非常复杂，或者产品类中的调用顺序不同产生了不同的效能，这个时候使用建造者模式非常合适；
-
-> Abstract Factory 
-+ https://skyyen999.gitbooks.io/-study-design-pattern-in-java/content/abstractFactory1.html
-+ 用抽象工廠來定義一個創建 產品 的介面，產品族裡面每個產品的具體類別由繼承抽象工廠的實體工廠決定。
-
 以下copy from http://jimmy0222.pixnet.net/blog/post/37095632-design-patterns%28%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F%29-%E8%87%AA%E6%88%91%E6%95%B4%E7%90%86
 
 Creational Patterns  【創建型(生成)模式】：
 
 在軟體工程中，是處理物件創建機制的設計模式。此類型模式試圖根據適合的情況來決定建立物件。單純的物件創建常會導致一些設計問題或增加設計的複雜度。創建型模式則藉由控制物件的生成方式來解決這問題。
 
-1.  Factory (工廠模式)： 
+> Factory (工廠模式)： 
 
      --Simple Factory  (簡單工廠模式)
 
@@ -44,7 +34,7 @@ Creational Patterns  【創建型(生成)模式】：
 
 > Singleton  (獨身模式或叫單例模式)：確保一個類只有一個實例，並提供對該實例的全局訪問。
 
-     --Registry of Singleton
+Registry of Singleton
 
 目的 : 讓一個 class 只能有一個 instance。
 
